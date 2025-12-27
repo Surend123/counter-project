@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Counter using HTML</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      background-color: #000;
+      color: #fff;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    .container {
+      padding: 40px;
+    }
+
+    h1 {
+      font-size: 36px;
+      margin-bottom: 15px;
+    }
+
+    .count-text {
+      font-size: 18px;
+      margin-bottom: 10px;
+    }
+
+    .error {
+      color: red;
+      font-size: 14px;
+      margin-bottom: 20px;
+      display: none;
+    }
+
+    .buttons {
+      display: flex;
+      gap: 15px;
+    }
+
+    button {
+      padding: 10px 25px;
+      font-size: 16px;
+      cursor: pointer;
+      border: 1px solid #fff;
+      background-color: #fff;
+      color: #000;
+    }
+
+    button.clear {
+      background-color: #000;
+      color: #fff;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h1>Counter using HTML</h1>
+
+    <div class="count-text" id="counter">
+      Your Current Count is : <span id="count">1</span>
+    </div>
+
+    <div class="error" id="error">
+      Error : Cannot go below 0
+    </div>
+
+    <div class="buttons">
+      <button onclick="decrement()">Decrement</button>
+      <button onclick="increment()">Increment</button>
+      <button class="clear" onclick="clearCount()">Clear</button>
+    </div>
+  </div>
+  <script src="script.js"></script>
+  </body>
+</html>
